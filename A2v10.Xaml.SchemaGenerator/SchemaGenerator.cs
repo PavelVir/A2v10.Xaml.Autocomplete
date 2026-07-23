@@ -259,26 +259,10 @@ internal sealed class SchemaGenerator
 		if (_enums.ContainsKey(fullName))
 			return;
 
-		var names = Enum.GetNames(enumType);
-		var values = Enum.GetValues(enumType);
-		var seen = new Dictionary<long, string>();
-		var result = new List<string>();
-
-		for (int i = 0; i < names.Length; i++)
-		{
-			long numericValue = Convert.ToInt64(values.GetValue(i));
-			if (seen.TryGetValue(numericValue, out string? original))
-			{
-				Console.WriteLine(
-					$"  Warning: enum alias '{enumType.Name}.{names[i]}'" +
-					$" == '{original}', skipping.");
-				continue;
-			}
-			seen[numericValue] = names[i];
-			result.Add(names[i]);
-		}
-
-		_enums[fullName] = result;
+		// Keep ALL names, including same-value aliases (e.g. ButtonStyle.Green ==
+		// Success, Orange == Warning). Aliases are valid XAML literals — dropping
+		// them makes the linter reject working markup.
+		_enums[fullName] = Enum.GetNames(enumType).ToList();
 	}
 
 	#endregion
@@ -591,8 +575,9 @@ internal sealed class SchemaGenerator
 
 	private static bool IsInfrastructureProperty(string name)
 	{
-		return name is "Bindings" or "Attach" or "BindImpl"
-			or "BaseUri" or "XamlStyle";
+		// NB: XamlStyle is NOT infrastructure — it is an authorable attribute
+		// (Style="{StyleResource ...}"), so it must stay in the schema.
+		return name is "Bindings" or "Attach" or "BindImpl" or "BaseUri";
 	}
 
 	private static bool IsReadOnlyCollectionProperty(PropertyInfo prop)

@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>a2v10-lint</AssemblyName>
+    <RootNamespace>A2v10XamlAutocomplete</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <!-- Reuse the schema JSON model (RawSchema) from the VSIX project — single source of truth -->
+  <ItemGroup>
+    <Compile Include="..\Schema\XamlSchemaLoader.cs" Link="Linked\XamlSchemaLoader.cs" />
+  </ItemGroup>
+
+  <!-- Ship the schema next to the exe so `a2v10-lint file.xaml` works with no -Schema arg -->
+  <ItemGroup>
+    <None Include="..\Resources\a2v10-xaml-schema.json"
+          CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

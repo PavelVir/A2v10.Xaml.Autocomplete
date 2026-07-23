@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "platformVersion": "10.1.8620.0",
+  "platformVersion": "10.1.8641.0",
   "elements": {
     "Accel": {
       "elementClrType": "A2v10.Xaml.Accel",
@@ -77,7 +77,7 @@
           "canBeAttribute": true
         },
         "Count": {
-          "declaredType": "System.Boolean",
+          "declaredType": "System.Boolean?",
           "canBeAttribute": true
         },
         "Collapsed": {
@@ -178,10 +178,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -202,6 +198,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -224,7 +224,7 @@
         "Slots": {
           "declaredType": "A2v10.Xaml.SlotDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.UIElementBase, A2v10.Xaml, Version=10.1.8620.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.UIElementBase, A2v10.Xaml, Version=10.1.8641.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "If": {
@@ -242,10 +242,6 @@
         "Render": {
           "declaredType": "A2v10.Xaml.RenderMode?",
           "isEnum": true,
-          "canBeAttribute": true
-        },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
           "canBeAttribute": true
         },
         "Margin": {
@@ -268,6 +264,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -299,10 +299,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -323,6 +319,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -359,10 +359,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -383,6 +379,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -426,10 +426,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -450,6 +446,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -524,10 +524,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -548,6 +544,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -629,10 +629,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -653,6 +649,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -801,10 +801,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -825,6 +821,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -894,10 +894,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -918,6 +914,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -953,10 +953,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -977,6 +973,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -1023,10 +1023,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -1047,6 +1043,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -1171,10 +1171,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -1195,6 +1191,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -1319,10 +1319,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -1343,6 +1339,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -1466,10 +1466,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -1490,6 +1486,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -1534,10 +1534,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -1558,6 +1554,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -1696,10 +1696,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -1720,6 +1716,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -1847,10 +1847,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -1871,6 +1867,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -1915,10 +1915,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -1939,6 +1935,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -2094,10 +2094,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -2118,6 +2114,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -2233,10 +2233,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -2257,6 +2253,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -2347,10 +2347,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -2371,6 +2367,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -2586,10 +2586,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -2610,6 +2606,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -2880,10 +2880,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -2904,6 +2900,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -3024,10 +3024,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -3048,6 +3044,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -3091,10 +3091,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -3115,6 +3111,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -3163,10 +3163,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -3187,6 +3183,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -3214,10 +3214,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -3238,6 +3234,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -3292,10 +3292,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -3316,6 +3312,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -3381,10 +3381,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -3405,6 +3401,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -3465,10 +3465,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -3489,6 +3485,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -3532,10 +3532,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -3556,6 +3552,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -3595,10 +3595,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -3619,6 +3615,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -3676,10 +3676,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -3700,6 +3696,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -3844,10 +3844,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -3869,6 +3865,10 @@
           "declaredType": "System.String",
           "canBeAttribute": true
         },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
+        },
         "Tip": {
           "declaredType": "System.String",
           "canBeAttribute": true
@@ -3883,6 +3883,10 @@
           "canBeAttribute": false
         },
         "Height": {
+          "declaredType": "A2v10.Xaml.Length",
+          "canBeAttribute": true
+        },
+        "Width": {
           "declaredType": "A2v10.Xaml.Length",
           "canBeAttribute": true
         },
@@ -3903,10 +3907,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -3927,6 +3927,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -4017,10 +4021,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -4041,6 +4041,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -4121,10 +4125,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -4145,6 +4145,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -4211,10 +4215,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -4235,6 +4235,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -4426,10 +4430,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -4450,6 +4450,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -4524,10 +4528,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -4548,6 +4548,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -4570,6 +4574,11 @@
         },
         "Command": {
           "declaredType": "A2v10.Xaml.Command",
+          "canBeAttribute": false
+        },
+        "CommandBar": {
+          "declaredType": "A2v10.Xaml.CommandBar",
+          "isElement": true,
           "canBeAttribute": false
         },
         "Bold": {
@@ -4609,10 +4618,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -4633,6 +4638,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -4762,10 +4771,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -4786,6 +4791,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -4921,10 +4930,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -4945,6 +4950,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -4993,10 +5002,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -5017,6 +5022,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -5052,10 +5061,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -5076,6 +5081,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -5219,10 +5228,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -5243,6 +5248,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -5335,10 +5344,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -5359,6 +5364,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -5411,10 +5420,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -5435,6 +5440,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -5568,10 +5577,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -5592,6 +5597,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -5800,10 +5809,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -5824,6 +5829,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -6044,10 +6053,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -6068,6 +6073,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -6095,10 +6104,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -6119,6 +6124,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -6194,10 +6203,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -6218,6 +6223,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -6351,10 +6360,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -6375,6 +6380,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -6419,10 +6428,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -6443,6 +6448,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -6621,10 +6630,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -6645,6 +6650,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -6727,10 +6736,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -6751,6 +6756,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -6818,10 +6827,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -6842,6 +6847,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -6910,10 +6919,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -6934,6 +6939,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -7002,10 +7011,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -7026,6 +7031,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -7169,10 +7178,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -7193,6 +7198,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -7332,10 +7341,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -7356,6 +7361,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -7542,10 +7551,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -7566,6 +7571,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -7752,10 +7761,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -7776,6 +7781,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -7966,10 +7975,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -7990,6 +7995,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -8180,10 +8189,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -8204,6 +8209,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -8333,10 +8342,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -8357,6 +8362,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -8539,10 +8548,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -8563,6 +8568,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -8649,10 +8658,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -8673,6 +8678,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -8750,10 +8759,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -8774,6 +8779,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -8953,10 +8962,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -8977,6 +8982,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -9028,10 +9037,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -9052,6 +9057,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -9087,10 +9096,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -9111,6 +9116,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -9162,10 +9171,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -9186,6 +9191,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -9288,10 +9297,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -9312,6 +9317,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -9370,10 +9379,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -9394,6 +9399,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -9500,10 +9509,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -9524,6 +9529,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -9592,10 +9601,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -9616,6 +9621,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -9727,7 +9736,7 @@
         "Resources": {
           "declaredType": "A2v10.Xaml.ResourceDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
           "canBeAttribute": false
         },
         "AccelCommands": {
@@ -9739,7 +9748,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8620.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8641.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -9789,10 +9798,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -9813,6 +9818,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -9897,10 +9906,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -9921,6 +9926,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -9997,10 +10006,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -10021,6 +10026,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -10058,10 +10067,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -10082,6 +10087,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -10158,10 +10167,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -10182,6 +10187,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -10254,10 +10263,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -10278,6 +10283,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -10364,8 +10373,128 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
+        "Margin": {
+          "declaredType": "A2v10.Xaml.Thickness",
+          "canBeAttribute": true
+        },
+        "Padding": {
+          "declaredType": "A2v10.Xaml.Thickness",
+          "canBeAttribute": true
+        },
+        "Wrap": {
+          "declaredType": "A2v10.Xaml.WrapMode",
+          "isEnum": true,
+          "canBeAttribute": true
+        },
+        "Absolute": {
+          "declaredType": "A2v10.Xaml.Thickness",
+          "canBeAttribute": true
+        },
+        "HtmlId": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
+        },
+        "Tip": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        }
+      }
+    },
+    "FlowPanel": {
+      "elementClrType": "A2v10.Xaml.FlowPanel",
+      "contentProperty": "Children",
+      "properties": {
+        "Orientation": {
+          "declaredType": "A2v10.Xaml.Orientation",
+          "isEnum": true,
+          "canBeAttribute": true
+        },
+        "WrapMode": {
+          "declaredType": "A2v10.Xaml.FlowWrap",
+          "isEnum": true,
+          "canBeAttribute": true
+        },
+        "Gap": {
+          "declaredType": "A2v10.Xaml.GapSize",
+          "canBeAttribute": true
+        },
+        "Border": {
+          "declaredType": "A2v10.Xaml.FlowBorderStyle",
+          "isEnum": true,
+          "canBeAttribute": true
+        },
+        "AlignItems": {
+          "declaredType": "A2v10.Xaml.AlignItems",
+          "isEnum": true,
+          "canBeAttribute": true
+        },
+        "JustifyItems": {
+          "declaredType": "A2v10.Xaml.JustifyItems",
+          "isEnum": true,
+          "canBeAttribute": true
+        },
+        "Header": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
+        },
+        "Behavior": {
+          "declaredType": "A2v10.Xaml.FlowBehavior",
+          "isEnum": true,
+          "canBeAttribute": true
+        },
+        "Collapsed": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Children": {
+          "declaredType": "A2v10.Xaml.UIElementCollection",
+          "isCollection": true,
+          "collectionItemType": "A2v10.Xaml.UIElementBase",
+          "canBeAttribute": false
+        },
+        "ItemsSource": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
+        },
+        "Bold": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Italic": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "CssClass": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        },
+        "UserSelect": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Print": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "If": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Show": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Hide": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Render": {
+          "declaredType": "A2v10.Xaml.RenderMode?",
+          "isEnum": true,
           "canBeAttribute": true
         },
         "Margin": {
@@ -10388,6 +10517,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -10455,10 +10588,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -10479,6 +10608,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -10594,10 +10727,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -10618,6 +10747,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -10676,10 +10809,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -10700,6 +10829,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -10758,10 +10891,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -10782,6 +10911,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -10821,10 +10954,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -10845,6 +10974,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -10901,10 +11034,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -10925,6 +11054,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -11013,10 +11146,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -11037,6 +11166,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -11084,7 +11217,7 @@
         "Resources": {
           "declaredType": "A2v10.Xaml.ResourceDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
           "canBeAttribute": false
         },
         "AccelCommands": {
@@ -11096,7 +11229,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8620.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8641.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -11146,10 +11279,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -11170,6 +11299,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -11285,10 +11418,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -11309,6 +11438,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -11333,7 +11466,7 @@
         "Resources": {
           "declaredType": "A2v10.Xaml.ResourceDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
           "canBeAttribute": false
         },
         "AccelCommands": {
@@ -11345,7 +11478,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8620.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8641.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -11395,10 +11528,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -11419,6 +11548,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -11450,7 +11583,7 @@
         "Resources": {
           "declaredType": "A2v10.Xaml.ResourceDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
           "canBeAttribute": false
         },
         "AccelCommands": {
@@ -11462,7 +11595,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8620.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8641.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -11512,10 +11645,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -11536,6 +11665,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -11558,7 +11691,7 @@
         "Resources": {
           "declaredType": "A2v10.Xaml.ResourceDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
           "canBeAttribute": false
         },
         "AccelCommands": {
@@ -11570,7 +11703,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8620.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8641.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -11620,10 +11753,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -11644,6 +11773,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -11701,10 +11834,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -11725,6 +11854,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -11796,10 +11929,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -11820,6 +11949,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -11909,10 +12042,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -11933,6 +12062,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -12007,10 +12140,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -12031,6 +12160,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -12107,10 +12240,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -12131,6 +12260,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -12222,10 +12355,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -12246,6 +12375,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -12312,10 +12445,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -12336,6 +12465,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -12424,10 +12557,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -12448,6 +12577,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -12475,10 +12608,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -12499,6 +12628,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -12577,10 +12710,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -12601,6 +12730,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -12716,7 +12849,7 @@
         "Resources": {
           "declaredType": "A2v10.Xaml.ResourceDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
           "canBeAttribute": false
         },
         "AccelCommands": {
@@ -12728,7 +12861,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8620.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8641.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -12778,10 +12911,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -12802,6 +12931,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -12872,10 +13005,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -12896,6 +13025,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -13001,10 +13134,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -13025,6 +13154,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -13124,10 +13257,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -13148,6 +13277,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -13330,10 +13463,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -13354,6 +13483,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -13425,10 +13558,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -13449,6 +13578,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -13518,10 +13651,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -13542,6 +13671,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -13600,10 +13733,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -13624,6 +13753,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -13682,10 +13815,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -13706,6 +13835,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -13776,10 +13909,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -13800,6 +13929,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -13861,10 +13994,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -13886,6 +14015,10 @@
           "declaredType": "System.String",
           "canBeAttribute": true
         },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
+        },
         "Tip": {
           "declaredType": "System.String",
           "canBeAttribute": true
@@ -13899,6 +14032,10 @@
         "Content": {
           "declaredType": "System.Object",
           "canBeAttribute": false
+        },
+        "HandleClick": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
         },
         "Block": {
           "declaredType": "System.Boolean?",
@@ -13951,10 +14088,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -13975,6 +14108,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -14082,10 +14219,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -14106,6 +14239,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -14167,10 +14304,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -14191,6 +14324,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -14254,10 +14391,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -14278,6 +14411,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -14404,10 +14541,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -14428,6 +14561,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -14515,10 +14652,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -14539,6 +14672,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -14626,10 +14763,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -14650,6 +14783,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -14737,10 +14874,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -14761,6 +14894,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -14835,10 +14972,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -14859,6 +14992,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -14929,10 +15066,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -14953,6 +15086,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -15022,10 +15159,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -15046,6 +15179,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -15121,10 +15258,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -15145,6 +15278,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -15230,10 +15367,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -15254,6 +15387,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -15383,10 +15520,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -15407,6 +15540,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -15586,10 +15723,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -15610,6 +15743,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -15668,10 +15805,6 @@
           "isEnum": true,
           "canBeAttribute": true
         },
-        "IsInGrid": {
-          "declaredType": "System.Boolean",
-          "canBeAttribute": true
-        },
         "Margin": {
           "declaredType": "A2v10.Xaml.Thickness",
           "canBeAttribute": true
@@ -15692,6 +15825,10 @@
         "HtmlId": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
         },
         "Tip": {
           "declaredType": "System.String",
@@ -15967,6 +16104,7 @@
       "Rename",
       "Report",
       "Requery",
+      "Robot",
       "Save",
       "SaveAs",
       "SaveClose",
@@ -16042,18 +16180,25 @@
       "Default",
       "Primary",
       "Danger",
+      "Red",
+      "Error",
       "Warning",
+      "Orange",
       "Info",
+      "Cyan",
       "Success",
+      "Green",
       "Outline",
       "Toolbar"
     ],
     "A2v10.Xaml.IconAlign": [
       "Default",
+      "Left",
       "Top"
     ],
     "A2v10.Xaml.ControlSize": [
       "Default",
+      "Medium",
       "Large",
       "Small",
       "Mini",
@@ -16070,6 +16215,7 @@
     ],
     "A2v10.Xaml.TextAlign": [
       "Default",
+      "Left",
       "Right",
       "Center"
     ],
@@ -16135,7 +16281,8 @@
       "Number",
       "Date",
       "CheckBox",
-      "Code"
+      "Code",
+      "Fit"
     ],
     "A2v10.Xaml.ColumnBackgroundStyle": [
       "None",
@@ -16270,6 +16417,7 @@
     ],
     "A2v10.Xaml.DialogSize": [
       "Default",
+      "Medium",
       "Small",
       "Large",
       "Max"
@@ -16282,6 +16430,7 @@
     ],
     "A2v10.Xaml.DropDownDirection": [
       "DownRight",
+      "Default",
       "DownLeft",
       "UpLeft",
       "UpRight"
@@ -16307,6 +16456,20 @@
       "End",
       "Stretch"
     ],
+    "A2v10.Xaml.FlowWrap": [
+      "Scroll",
+      "Wrap"
+    ],
+    "A2v10.Xaml.FlowBorderStyle": [
+      "None",
+      "Light",
+      "Normal"
+    ],
+    "A2v10.Xaml.FlowBehavior": [
+      "Static",
+      "Collapsible",
+      "Popup"
+    ],
     "A2v10.Xaml.AutoFlowMode": [
       "Default",
       "Row",
@@ -16327,7 +16490,9 @@
     ],
     "A2v10.Xaml.Overflow": [
       "Visible",
+      "True",
       "Hidden",
+      "False",
       "Auto"
     ],
     "A2v10.Xaml.PaneStyle": [
@@ -16411,6 +16576,7 @@
     ],
     "A2v10.Xaml.PopoverBackgroundStyle": [
       "Default",
+      "Yellow",
       "Cyan",
       "Green",
       "Red",
@@ -16467,10 +16633,6 @@
     "A2v10.Xaml.Drawing.BorderStyle": [
       "Default",
       "Dashed"
-    ],
-    "A2v10.Xaml.Toolbar.ToolbarAlign": [
-      "Left",
-      "Right"
     ]
   },
   "allowedChildElements": {
@@ -16516,6 +16678,7 @@
       "FilePreview",
       "Flex",
       "FlexList",
+      "FlowPanel",
       "FullHeightPanel",
       "Graphics",
       "Grid",
@@ -16651,6 +16814,7 @@
       "FieldSet",
       "Flex",
       "FlexList",
+      "FlowPanel",
       "FullHeightPanel",
       "Grid",
       "GridGroup",
@@ -16847,6 +17011,7 @@
       "FilterItem",
       "Flex",
       "FlexList",
+      "FlowPanel",
       "FullHeightPanel",
       "Graphics",
       "Grid",
@@ -16969,6 +17134,288 @@
     ]
   },
   "attachedProperties": {
+    "FlowPanel.Grow": {
+      "type": "System.Int32?",
+      "canBeAttribute": true,
+      "applicableTags": [
+        "Alert",
+        "Badge",
+        "Block",
+        "Bold",
+        "Break",
+        "Button",
+        "Calendar",
+        "Canvas",
+        "Card",
+        "CardBody",
+        "ChatItem",
+        "CheckBox",
+        "Code",
+        "CollectionView",
+        "ColorComboBox",
+        "ColorComboBoxItem",
+        "ColorPicker",
+        "ComboBox",
+        "ComboBoxItem",
+        "CommandBar",
+        "Component",
+        "ComponentSlot",
+        "ContentControl",
+        "Dashboard",
+        "DataColumn",
+        "DataGrid",
+        "DatePicker",
+        "Diagram",
+        "Dialog",
+        "DropDownMegaMenu",
+        "DropDownMenu",
+        "EUSignFrame",
+        "EmptyPanel",
+        "FieldSet",
+        "FileImage",
+        "FilePreview",
+        "Flex",
+        "FlexList",
+        "FlowPanel",
+        "FullHeightPanel",
+        "Graphics",
+        "Grid",
+        "GridDivider",
+        "GridGroup",
+        "Group",
+        "Header",
+        "Html",
+        "HtmlElement",
+        "Hyperlink",
+        "IFrame",
+        "Image",
+        "ImageList",
+        "Include",
+        "IndexPage",
+        "InlineDialog",
+        "InlineTextBox",
+        "Italic",
+        "JsonView",
+        "KanbanBoard",
+        "KanbanCard",
+        "Label",
+        "Lazy",
+        "Line",
+        "List",
+        "ListItem",
+        "ListItemSimple",
+        "MenuItem",
+        "MultiSelect",
+        "Page",
+        "Pager",
+        "Panel",
+        "Paragraph",
+        "Partial",
+        "PartialBlock",
+        "PdfViewer",
+        "PeriodPicker",
+        "Popover",
+        "Popup",
+        "PropertyGrid",
+        "PropertyGridItem",
+        "Radio",
+        "Repeater",
+        "SearchBox",
+        "Selector",
+        "SelectorSimple",
+        "Separator",
+        "Sheet",
+        "SheetCell",
+        "SheetGroupCell",
+        "SheetPage",
+        "SheetRow",
+        "SheetSection",
+        "SheetTreeSection",
+        "SiteImage",
+        "Slot",
+        "Span",
+        "SpanIcon",
+        "SpanSum",
+        "Splitter",
+        "StackPanel",
+        "StateCard",
+        "Static",
+        "StaticImage",
+        "Switch",
+        "SwitchBox",
+        "Tab",
+        "TabBar",
+        "TabButton",
+        "TabPanel",
+        "Table",
+        "TableCell",
+        "TableMarkCell",
+        "TableRow",
+        "TableRowDivider",
+        "TagLabel",
+        "TagsControl",
+        "TagsFilter",
+        "TagsList",
+        "Taskpad",
+        "Text",
+        "TextBox",
+        "TextBoxBindNum",
+        "TextBoxBindSum",
+        "TimePicker",
+        "Toolbar",
+        "ToolbarAligner",
+        "TreeGrid",
+        "TreeGridColumn",
+        "TreeView",
+        "TreeViewItem",
+        "UploadFile",
+        "UploadFileSimple",
+        "ValidatorLabel",
+        "Wizard",
+        "WizardPage"
+      ]
+    },
+    "FlowPanel.AlignSelf": {
+      "type": "System.Object",
+      "canBeAttribute": false,
+      "applicableTags": [
+        "Alert",
+        "Badge",
+        "Block",
+        "Bold",
+        "Break",
+        "Button",
+        "Calendar",
+        "Canvas",
+        "Card",
+        "CardBody",
+        "ChatItem",
+        "CheckBox",
+        "Code",
+        "CollectionView",
+        "ColorComboBox",
+        "ColorComboBoxItem",
+        "ColorPicker",
+        "ComboBox",
+        "ComboBoxItem",
+        "CommandBar",
+        "Component",
+        "ComponentSlot",
+        "ContentControl",
+        "Dashboard",
+        "DataColumn",
+        "DataGrid",
+        "DatePicker",
+        "Diagram",
+        "Dialog",
+        "DropDownMegaMenu",
+        "DropDownMenu",
+        "EUSignFrame",
+        "EmptyPanel",
+        "FieldSet",
+        "FileImage",
+        "FilePreview",
+        "Flex",
+        "FlexList",
+        "FlowPanel",
+        "FullHeightPanel",
+        "Graphics",
+        "Grid",
+        "GridDivider",
+        "GridGroup",
+        "Group",
+        "Header",
+        "Html",
+        "HtmlElement",
+        "Hyperlink",
+        "IFrame",
+        "Image",
+        "ImageList",
+        "Include",
+        "IndexPage",
+        "InlineDialog",
+        "InlineTextBox",
+        "Italic",
+        "JsonView",
+        "KanbanBoard",
+        "KanbanCard",
+        "Label",
+        "Lazy",
+        "Line",
+        "List",
+        "ListItem",
+        "ListItemSimple",
+        "MenuItem",
+        "MultiSelect",
+        "Page",
+        "Pager",
+        "Panel",
+        "Paragraph",
+        "Partial",
+        "PartialBlock",
+        "PdfViewer",
+        "PeriodPicker",
+        "Popover",
+        "Popup",
+        "PropertyGrid",
+        "PropertyGridItem",
+        "Radio",
+        "Repeater",
+        "SearchBox",
+        "Selector",
+        "SelectorSimple",
+        "Separator",
+        "Sheet",
+        "SheetCell",
+        "SheetGroupCell",
+        "SheetPage",
+        "SheetRow",
+        "SheetSection",
+        "SheetTreeSection",
+        "SiteImage",
+        "Slot",
+        "Span",
+        "SpanIcon",
+        "SpanSum",
+        "Splitter",
+        "StackPanel",
+        "StateCard",
+        "Static",
+        "StaticImage",
+        "Switch",
+        "SwitchBox",
+        "Tab",
+        "TabBar",
+        "TabButton",
+        "TabPanel",
+        "Table",
+        "TableCell",
+        "TableMarkCell",
+        "TableRow",
+        "TableRowDivider",
+        "TagLabel",
+        "TagsControl",
+        "TagsFilter",
+        "TagsList",
+        "Taskpad",
+        "Text",
+        "TextBox",
+        "TextBoxBindNum",
+        "TextBoxBindSum",
+        "TimePicker",
+        "Toolbar",
+        "ToolbarAligner",
+        "TreeGrid",
+        "TreeGridColumn",
+        "TreeView",
+        "TreeViewItem",
+        "UploadFile",
+        "UploadFileSimple",
+        "ValidatorLabel",
+        "Wizard",
+        "WizardPage"
+      ]
+    },
     "FullHeightPanel.Fill": {
       "type": "System.Boolean?",
       "canBeAttribute": true,
@@ -17011,6 +17458,7 @@
         "FilePreview",
         "Flex",
         "FlexList",
+        "FlowPanel",
         "FullHeightPanel",
         "Graphics",
         "Grid",
@@ -17151,6 +17599,7 @@
         "FilePreview",
         "Flex",
         "FlexList",
+        "FlowPanel",
         "FullHeightPanel",
         "Graphics",
         "Grid",
@@ -17291,6 +17740,7 @@
         "FilePreview",
         "Flex",
         "FlexList",
+        "FlowPanel",
         "FullHeightPanel",
         "Graphics",
         "Grid",
@@ -17431,6 +17881,7 @@
         "FilePreview",
         "Flex",
         "FlexList",
+        "FlowPanel",
         "FullHeightPanel",
         "Graphics",
         "Grid",
@@ -17571,6 +18022,7 @@
         "FilePreview",
         "Flex",
         "FlexList",
+        "FlowPanel",
         "FullHeightPanel",
         "Graphics",
         "Grid",
@@ -17711,6 +18163,7 @@
         "FilePreview",
         "Flex",
         "FlexList",
+        "FlowPanel",
         "FullHeightPanel",
         "Graphics",
         "Grid",
@@ -17852,6 +18305,7 @@
         "FilePreview",
         "Flex",
         "FlexList",
+        "FlowPanel",
         "FullHeightPanel",
         "Graphics",
         "Grid",
@@ -17992,6 +18446,7 @@
         "FilePreview",
         "Flex",
         "FlexList",
+        "FlowPanel",
         "FullHeightPanel",
         "Graphics",
         "Grid",
@@ -18132,6 +18587,7 @@
         "FilePreview",
         "Flex",
         "FlexList",
+        "FlowPanel",
         "FullHeightPanel",
         "Graphics",
         "Grid",
@@ -18231,9 +18687,8 @@
       ]
     },
     "Toolbar.Align": {
-      "type": "A2v10.Xaml.Toolbar.ToolbarAlign",
-      "isEnum": true,
-      "canBeAttribute": true,
+      "type": "System.Object",
+      "canBeAttribute": false,
       "applicableTags": [
         "Alert",
         "Badge",
@@ -18273,6 +18728,7 @@
         "FilePreview",
         "Flex",
         "FlexList",
+        "FlowPanel",
         "FullHeightPanel",
         "Graphics",
         "Grid",
