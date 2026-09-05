@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "platformVersion": "10.1.8641.0",
+  "platformVersion": "10.1.8650.0",
   "elements": {
     "Accel": {
       "elementClrType": "A2v10.Xaml.Accel",
@@ -224,7 +224,7 @@
         "Slots": {
           "declaredType": "A2v10.Xaml.SlotDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.UIElementBase, A2v10.Xaml, Version=10.1.8641.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.UIElementBase, A2v10.Xaml, Version=10.1.8650.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "If": {
@@ -2479,7 +2479,9 @@
         },
         "GroupBy": {
           "declaredType": "A2v10.Xaml.GroupDescriptions",
-          "canBeAttribute": true
+          "isCollection": true,
+          "collectionItemType": "A2v10.Xaml.GroupDescription",
+          "canBeAttribute": false
         },
         "ContextMenu": {
           "declaredType": "A2v10.Xaml.DropDownMenu",
@@ -9748,7 +9750,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8641.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8650.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -10408,8 +10410,8 @@
       "elementClrType": "A2v10.Xaml.FlowPanel",
       "contentProperty": "Children",
       "properties": {
-        "Orientation": {
-          "declaredType": "A2v10.Xaml.Orientation",
+        "Axis": {
+          "declaredType": "A2v10.Xaml.FlowAxis",
           "isEnum": true,
           "canBeAttribute": true
         },
@@ -10448,6 +10450,11 @@
         },
         "Collapsed": {
           "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "LabelAt": {
+          "declaredType": "A2v10.Xaml.FlowLabelAt",
+          "isEnum": true,
           "canBeAttribute": true
         },
         "Children": {
@@ -11229,7 +11236,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8641.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8650.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -11478,7 +11485,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8641.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8650.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -11595,7 +11602,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8641.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8650.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -11703,7 +11710,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8641.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8650.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -12861,7 +12868,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8641.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8650.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -13090,6 +13097,10 @@
           "canBeAttribute": true
         },
         "FitWidth": {
+          "declaredType": "System.Boolean",
+          "canBeAttribute": true
+        },
+        "Stale": {
           "declaredType": "System.Boolean",
           "canBeAttribute": true
         },
@@ -16456,6 +16467,10 @@
       "End",
       "Stretch"
     ],
+    "A2v10.Xaml.FlowAxis": [
+      "Columns",
+      "Rows"
+    ],
     "A2v10.Xaml.FlowWrap": [
       "Scroll",
       "Wrap"
@@ -16469,6 +16484,10 @@
       "Static",
       "Collapsible",
       "Popup"
+    ],
+    "A2v10.Xaml.FlowLabelAt": [
+      "Top",
+      "Left"
     ],
     "A2v10.Xaml.AutoFlowMode": [
       "Default",
