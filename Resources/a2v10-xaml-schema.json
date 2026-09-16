@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "platformVersion": "10.1.8650.0",
+  "platformVersion": "10.1.8660.0",
   "elements": {
     "Accel": {
       "elementClrType": "A2v10.Xaml.Accel",
@@ -224,7 +224,7 @@
         "Slots": {
           "declaredType": "A2v10.Xaml.SlotDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.UIElementBase, A2v10.Xaml, Version=10.1.8650.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.UIElementBase, A2v10.Xaml, Version=10.1.8660.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "If": {
@@ -3148,6 +3148,10 @@
           "declaredType": "A2v10.Xaml.Length",
           "canBeAttribute": true
         },
+        "CssClass": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        },
         "If": {
           "declaredType": "System.Boolean?",
           "canBeAttribute": true
@@ -5035,6 +5039,73 @@
         }
       }
     },
+    "PdfReportViewer": {
+      "elementClrType": "A2v10.Xaml.PdfReportViewer",
+      "properties": {
+        "Url": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        },
+        "Height": {
+          "declaredType": "A2v10.Xaml.Length",
+          "canBeAttribute": true
+        },
+        "Report": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        },
+        "Argument": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        },
+        "If": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Show": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Hide": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Render": {
+          "declaredType": "A2v10.Xaml.RenderMode?",
+          "isEnum": true,
+          "canBeAttribute": true
+        },
+        "Margin": {
+          "declaredType": "A2v10.Xaml.Thickness",
+          "canBeAttribute": true
+        },
+        "Padding": {
+          "declaredType": "A2v10.Xaml.Thickness",
+          "canBeAttribute": true
+        },
+        "Wrap": {
+          "declaredType": "A2v10.Xaml.WrapMode",
+          "isEnum": true,
+          "canBeAttribute": true
+        },
+        "Absolute": {
+          "declaredType": "A2v10.Xaml.Thickness",
+          "canBeAttribute": true
+        },
+        "HtmlId": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
+        },
+        "Tip": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        }
+      }
+    },
     "PdfViewer": {
       "elementClrType": "A2v10.Xaml.PdfViewer",
       "properties": {
@@ -5044,6 +5115,10 @@
         },
         "Source": {
           "declaredType": "System.String",
+          "canBeAttribute": true
+        },
+        "Height": {
+          "declaredType": "A2v10.Xaml.Length",
           "canBeAttribute": true
         },
         "If": {
@@ -7071,6 +7146,10 @@
         "SettingsText": {
           "declaredType": "System.String",
           "canBeAttribute": true
+        },
+        "SettingsCommand": {
+          "declaredType": "A2v10.Xaml.Command",
+          "canBeAttribute": false
         },
         "Value": {
           "declaredType": "System.Object",
@@ -9750,7 +9829,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8650.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8660.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -11236,7 +11315,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8650.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8660.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -11485,7 +11564,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8650.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8660.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -11602,7 +11681,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8650.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8660.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -11710,7 +11789,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8650.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8660.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -12868,7 +12947,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8650.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8660.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -16733,6 +16812,7 @@
       "Paragraph",
       "Partial",
       "PartialBlock",
+      "PdfReportViewer",
       "PdfViewer",
       "PeriodPicker",
       "Popover",
@@ -17069,6 +17149,7 @@
       "Partial",
       "PartialBlock",
       "Path",
+      "PdfReportViewer",
       "PdfViewer",
       "PeriodPicker",
       "Popover",
@@ -17231,6 +17312,7 @@
         "Paragraph",
         "Partial",
         "PartialBlock",
+        "PdfReportViewer",
         "PdfViewer",
         "PeriodPicker",
         "Popover",
@@ -17372,6 +17454,7 @@
         "Paragraph",
         "Partial",
         "PartialBlock",
+        "PdfReportViewer",
         "PdfViewer",
         "PeriodPicker",
         "Popover",
@@ -17513,6 +17596,7 @@
         "Paragraph",
         "Partial",
         "PartialBlock",
+        "PdfReportViewer",
         "PdfViewer",
         "PeriodPicker",
         "Popover",
@@ -17654,6 +17738,7 @@
         "Paragraph",
         "Partial",
         "PartialBlock",
+        "PdfReportViewer",
         "PdfViewer",
         "PeriodPicker",
         "Popover",
@@ -17795,6 +17880,7 @@
         "Paragraph",
         "Partial",
         "PartialBlock",
+        "PdfReportViewer",
         "PdfViewer",
         "PeriodPicker",
         "Popover",
@@ -17936,6 +18022,7 @@
         "Paragraph",
         "Partial",
         "PartialBlock",
+        "PdfReportViewer",
         "PdfViewer",
         "PeriodPicker",
         "Popover",
@@ -18077,6 +18164,7 @@
         "Paragraph",
         "Partial",
         "PartialBlock",
+        "PdfReportViewer",
         "PdfViewer",
         "PeriodPicker",
         "Popover",
@@ -18218,6 +18306,7 @@
         "Paragraph",
         "Partial",
         "PartialBlock",
+        "PdfReportViewer",
         "PdfViewer",
         "PeriodPicker",
         "Popover",
@@ -18360,6 +18449,7 @@
         "Paragraph",
         "Partial",
         "PartialBlock",
+        "PdfReportViewer",
         "PdfViewer",
         "PeriodPicker",
         "Popover",
@@ -18501,6 +18591,7 @@
         "Paragraph",
         "Partial",
         "PartialBlock",
+        "PdfReportViewer",
         "PdfViewer",
         "PeriodPicker",
         "Popover",
@@ -18642,6 +18733,7 @@
         "Paragraph",
         "Partial",
         "PartialBlock",
+        "PdfReportViewer",
         "PdfViewer",
         "PeriodPicker",
         "Popover",
@@ -18783,6 +18875,7 @@
         "Paragraph",
         "Partial",
         "PartialBlock",
+        "PdfReportViewer",
         "PdfViewer",
         "PeriodPicker",
         "Popover",
