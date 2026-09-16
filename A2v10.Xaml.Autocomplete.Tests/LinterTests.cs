@@ -15,8 +15,9 @@ public class LinterTests
     private static System.Collections.Generic.List<Diagnostic> Lint(string body)
         => Linter.Lint($"<Page xmlns=\"{Ns}\">{body}</Page>", "test.xaml");
 
-    private static bool HasRule(System.Collections.Generic.List<Diagnostic> d, string rule)
-        => d.Any(x => x.Rule == rule && x.Severity == Severity.Error);
+    private static bool HasRule(
+        System.Collections.Generic.List<Diagnostic> d, string rule, Severity severity = Severity.Error)
+        => d.Any(x => x.Rule == rule && x.Severity == severity);
 
     [Fact]
     public void CleanPage_HasNoErrors()
@@ -129,5 +130,68 @@ public class LinterTests
             @"<FilterDescription Property=""Name"" DataType=""String"" />" +
             @"</CollectionView.Filter></CollectionView>");
         Assert.DoesNotContain(d, x => x.Severity == Severity.Error);
+    }
+
+    // ---- copy-readonly-gate (#17319) — a warning-level rule, hence the explicit Severity ----------
+    [Fact]
+    public void CopyButton_LiteralCopyUrl_Ungated_IsFlagged()
+    {
+        var d = Lint(@"<Button Command=""{BindCmd Open, Argument={Bind}, Url='/act/invoice/copy'}"" Icon=""Copy"" />");
+        Assert.True(HasRule(d, "copy-readonly-gate", Severity.Warning));
+    }
+
+    [Fact]
+    public void CopyButton_DialogActionCopy_Ungated_IsFlagged()
+    {
+        var d = Lint(@"<Button Command=""{BindCmd Dialog, Action=Copy, Argument={Bind}, Url='/catalog/agreement/copy'}"" Icon=""Copy"" />");
+        Assert.True(HasRule(d, "copy-readonly-gate", Severity.Warning));
+    }
+
+    [Fact]
+    public void CopyButton_BoundCopyUrl_Ungated_IsFlagged()
+    {
+        var d = Lint(@"<Button Command=""{BindCmd Open, Argument={Bind}, Url={Bind CopyUrl}}"" Icon=""Copy"" />");
+        Assert.True(HasRule(d, "copy-readonly-gate", Severity.Warning));
+    }
+
+    [Fact]
+    public void CopyButton_GatedByIf_IsClean()
+    {
+        var d = Lint(@"<Button Command=""{BindCmd Open, Argument={Bind}, Url='/act/invoice/copy'}"" Icon=""Copy"" If=""{Bind !Root.$readOnly}"" />");
+        Assert.False(HasRule(d, "copy-readonly-gate", Severity.Warning));
+    }
+
+    // CheckReadOnly=True greys the button out instead of hiding it — also a gate, so no warning.
+    // The command must be Open/Dialog on a /copy route, otherwise the rule bails out one guard earlier
+    // and the test would pass without ever reaching the CheckReadOnly branch.
+    [Fact]
+    public void CopyButton_CheckReadOnly_IsClean()
+    {
+        var d = Lint(@"<Button Command=""{BindCmd Dialog, Action=Copy, CheckReadOnly=True, Argument={Bind}, Url='/catalog/agreement/copy'}"" Icon=""Copy"" />");
+        Assert.False(HasRule(d, "copy-readonly-gate", Severity.Warning));
+    }
+
+    // plan/basicplan/index.view.xaml: Copy as an Execute command — a different family the rule does not
+    // police at all (it never navigates to a /copy route), so it must stay silent regardless of gating.
+    [Fact]
+    public void CopyButton_ExecuteCommand_IsOutOfScope()
+    {
+        var d = Lint(@"<Button Command=""{BindCmd Execute, CommandName=copyPlan, Argument={Bind}}"" Icon=""Copy"" />");
+        Assert.False(HasRule(d, "copy-readonly-gate", Severity.Warning));
+    }
+
+    [Fact]
+    public void CopyToClipboardHyperlink_IsClean()
+    {
+        // settings/profile: Icon="Copy" on a Hyperlink copies a value to the clipboard — not a create action.
+        var d = Lint(@"<Hyperlink Command=""{BindCmd Execute, CommandName='copyKey', Argument={Bind}}"" Icon=""Copy"" />");
+        Assert.False(HasRule(d, "copy-readonly-gate", Severity.Warning));
+    }
+
+    [Fact]
+    public void EditButton_IsClean()
+    {
+        var d = Lint(@"<Button Command=""{BindCmd Open, Argument={Bind}, Url='/act/invoice/edit'}"" Icon=""Edit"" />");
+        Assert.False(HasRule(d, "copy-readonly-gate", Severity.Warning));
     }
 }

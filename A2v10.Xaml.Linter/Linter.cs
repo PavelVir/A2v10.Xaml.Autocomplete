@@ -13,6 +13,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using System.Text.RegularExpressions;
 using System.Xml;
 
 namespace A2v10XamlAutocomplete;
@@ -143,6 +144,8 @@ internal sealed class XamlLinter
             {
                 ValidateElementExists(local, line, col, file, diags);
                 ValidateAttributes(reader, li, local, file, diags);
+                if (local == "Button")
+                    CheckCopyReadOnlyGate(reader, line, col, file, diags);
             }
         }
 
@@ -230,6 +233,43 @@ internal sealed class XamlLinter
             while (reader.MoveToNextAttribute());
             reader.MoveToElement();
         }
+    }
+
+    // A row-level «Копіювати» opens /<module>/<view>/copy — a NEW unsaved document, i.e. the same
+    // create action as «Створити», so it must disappear under read-only just like the neighbouring
+    // «Видалити». The gate is written by hand in every view (there is no shared row-command
+    // component), and it was forgotten three times running: #16543 → #17052 → #17315 → #17319.
+    //
+    // The signal is the TARGET, not the neighbours: a Copy-icon Button whose command opens a
+    // .../copy route (literal Url, {Bind CopyUrl}, or Dialog Action=Copy). That also keeps the
+    // rule silent on the other Copy-icon controls — copy-to-clipboard Hyperlinks (not Buttons at
+    // all) and Execute commands that already carry CheckReadOnly=True.
+    // Not RegexOptions.Compiled: the linter is a short-lived process (one per XAML save via the
+    // PostToolUse hook), and these patterns only run for Icon="Copy" buttons — a handful of matches
+    // per run never repays the Reflection.Emit codegen that Compiled pays at static init.
+    private static readonly Regex CopyRouteRx = new(
+        @"Action\s*=\s*Copy\b|Url\s*=\s*'[^']*/copy'|Url\s*=\s*\{\s*Bind\s+CopyUrl\s*\}",
+        RegexOptions.IgnoreCase);
+
+    private static readonly Regex OpenOrDialogRx = new(
+        @"\{\s*BindCmd\s+(Open|Dialog)\b", RegexOptions.IgnoreCase);
+
+    private static void CheckCopyReadOnlyGate(
+        XmlReader reader, int line, int col, string file, List<Diagnostic> diags)
+    {
+        string icon = reader.GetAttribute("Icon");
+        if (!string.Equals(icon, "Copy", StringComparison.OrdinalIgnoreCase)) return;
+
+        string cmd = reader.GetAttribute("Command");
+        if (cmd == null || !OpenOrDialogRx.IsMatch(cmd) || !CopyRouteRx.IsMatch(cmd)) return;
+
+        // Either gate is accepted: If= hides the button (project canon), CheckReadOnly greys it out.
+        if (reader.GetAttribute("If") != null) return;
+        if (cmd.IndexOf("CheckReadOnly=True", StringComparison.OrdinalIgnoreCase) >= 0) return;
+
+        Add(diags, file, line, col, Severity.Warning, "copy-readonly-gate",
+            "Row «Copy» button opens a /copy route (a create action) but is not gated for read-only. "
+            + "Add If=\"{Bind !Root.$readOnly}\" — and check the index model emits [!!ReadOnly].");
     }
 
     private void ValidateAttachedAttribute(
