@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "platformVersion": "10.1.8660.0",
+  "platformVersion": "10.1.8671.0",
   "elements": {
     "Accel": {
       "elementClrType": "A2v10.Xaml.Accel",
@@ -224,7 +224,7 @@
         "Slots": {
           "declaredType": "A2v10.Xaml.SlotDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.UIElementBase, A2v10.Xaml, Version=10.1.8660.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.UIElementBase, A2v10.Xaml, Version=10.1.8671.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "If": {
@@ -610,6 +610,136 @@
         },
         "Print": {
           "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "If": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Show": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Hide": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Render": {
+          "declaredType": "A2v10.Xaml.RenderMode?",
+          "isEnum": true,
+          "canBeAttribute": true
+        },
+        "Margin": {
+          "declaredType": "A2v10.Xaml.Thickness",
+          "canBeAttribute": true
+        },
+        "Padding": {
+          "declaredType": "A2v10.Xaml.Thickness",
+          "canBeAttribute": true
+        },
+        "Wrap": {
+          "declaredType": "A2v10.Xaml.WrapMode",
+          "isEnum": true,
+          "canBeAttribute": true
+        },
+        "Absolute": {
+          "declaredType": "A2v10.Xaml.Thickness",
+          "canBeAttribute": true
+        },
+        "HtmlId": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
+        },
+        "Tip": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        }
+      }
+    },
+    "BlobImage": {
+      "elementClrType": "A2v10.Xaml.BlobImage",
+      "properties": {
+        "Url": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        },
+        "Value": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
+        },
+        "Width": {
+          "declaredType": "A2v10.Xaml.Length",
+          "canBeAttribute": true
+        },
+        "Height": {
+          "declaredType": "A2v10.Xaml.Length",
+          "canBeAttribute": true
+        },
+        "If": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Show": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Hide": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Render": {
+          "declaredType": "A2v10.Xaml.RenderMode?",
+          "isEnum": true,
+          "canBeAttribute": true
+        },
+        "Margin": {
+          "declaredType": "A2v10.Xaml.Thickness",
+          "canBeAttribute": true
+        },
+        "Padding": {
+          "declaredType": "A2v10.Xaml.Thickness",
+          "canBeAttribute": true
+        },
+        "Wrap": {
+          "declaredType": "A2v10.Xaml.WrapMode",
+          "isEnum": true,
+          "canBeAttribute": true
+        },
+        "Absolute": {
+          "declaredType": "A2v10.Xaml.Thickness",
+          "canBeAttribute": true
+        },
+        "HtmlId": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
+        },
+        "Tip": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        }
+      }
+    },
+    "BlobPreview": {
+      "elementClrType": "A2v10.Xaml.BlobPreview",
+      "properties": {
+        "Value": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
+        },
+        "Width": {
+          "declaredType": "A2v10.Xaml.Length",
+          "canBeAttribute": true
+        },
+        "Height": {
+          "declaredType": "A2v10.Xaml.Length",
           "canBeAttribute": true
         },
         "If": {
@@ -5714,6 +5844,10 @@
           "declaredType": "System.String",
           "canBeAttribute": true
         },
+        "ColorProperty": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        },
         "Placeholder": {
           "declaredType": "System.String",
           "canBeAttribute": true
@@ -5955,6 +6089,10 @@
           "canBeAttribute": true
         },
         "DisplayProperty": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        },
+        "ColorProperty": {
           "declaredType": "System.String",
           "canBeAttribute": true
         },
@@ -8301,6 +8439,132 @@
         }
       }
     },
+    "TextEditor": {
+      "elementClrType": "A2v10.Xaml.TextEditor",
+      "properties": {
+        "Value": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
+        },
+        "Placeholder": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        },
+        "Disabled": {
+          "declaredType": "System.Boolean",
+          "canBeAttribute": true
+        },
+        "Delegates": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
+        },
+        "If": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Show": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Hide": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Render": {
+          "declaredType": "A2v10.Xaml.RenderMode?",
+          "isEnum": true,
+          "canBeAttribute": true
+        },
+        "Margin": {
+          "declaredType": "A2v10.Xaml.Thickness",
+          "canBeAttribute": true
+        },
+        "Padding": {
+          "declaredType": "A2v10.Xaml.Thickness",
+          "canBeAttribute": true
+        },
+        "Wrap": {
+          "declaredType": "A2v10.Xaml.WrapMode",
+          "isEnum": true,
+          "canBeAttribute": true
+        },
+        "Absolute": {
+          "declaredType": "A2v10.Xaml.Thickness",
+          "canBeAttribute": true
+        },
+        "HtmlId": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
+        },
+        "Tip": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        }
+      }
+    },
+    "TextView": {
+      "elementClrType": "A2v10.Xaml.TextView",
+      "properties": {
+        "Value": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
+        },
+        "Delegates": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
+        },
+        "If": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Show": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Hide": {
+          "declaredType": "System.Boolean?",
+          "canBeAttribute": true
+        },
+        "Render": {
+          "declaredType": "A2v10.Xaml.RenderMode?",
+          "isEnum": true,
+          "canBeAttribute": true
+        },
+        "Margin": {
+          "declaredType": "A2v10.Xaml.Thickness",
+          "canBeAttribute": true
+        },
+        "Padding": {
+          "declaredType": "A2v10.Xaml.Thickness",
+          "canBeAttribute": true
+        },
+        "Wrap": {
+          "declaredType": "A2v10.Xaml.WrapMode",
+          "isEnum": true,
+          "canBeAttribute": true
+        },
+        "Absolute": {
+          "declaredType": "A2v10.Xaml.Thickness",
+          "canBeAttribute": true
+        },
+        "HtmlId": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        },
+        "XamlStyle": {
+          "declaredType": "System.Object",
+          "canBeAttribute": false
+        },
+        "Tip": {
+          "declaredType": "System.String",
+          "canBeAttribute": true
+        }
+      }
+    },
     "TimePicker": {
       "elementClrType": "A2v10.Xaml.TimePicker",
       "contentProperty": "AddOns",
@@ -9829,7 +10093,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8660.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8671.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -11315,7 +11579,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8660.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8671.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -11564,7 +11828,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8660.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8671.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -11681,7 +11945,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8660.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8671.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -11789,7 +12053,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8660.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8671.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -12947,7 +13211,7 @@
         "Components": {
           "declaredType": "A2v10.Xaml.ComponentDictionary",
           "isCollection": true,
-          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8660.0, Culture=neutral, PublicKeyToken=null]]",
+          "collectionItemType": "System.Collections.Generic.KeyValuePair\u00602[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[A2v10.Xaml.XamlElement, A2v10.Xaml, Version=10.1.8671.0, Culture=neutral, PublicKeyToken=null]]",
           "canBeAttribute": false
         },
         "Children": {
@@ -16708,7 +16972,8 @@
       "Magenta",
       "LightGray",
       "Olive",
-      "Teal"
+      "Teal",
+      "White"
     ],
     "A2v10.Xaml.TextSize": [
       "Normal",
@@ -16740,6 +17005,8 @@
     "A2v10.Xaml.UIElementBase": [
       "Alert",
       "Badge",
+      "BlobImage",
+      "BlobPreview",
       "Block",
       "Bold",
       "Break",
@@ -16862,6 +17129,8 @@
       "TextBox",
       "TextBoxBindNum",
       "TextBoxBindSum",
+      "TextEditor",
+      "TextView",
       "TimePicker",
       "Toolbar",
       "ToolbarAligner",
@@ -17065,6 +17334,8 @@
       "ActionButton",
       "Alert",
       "Badge",
+      "BlobImage",
+      "BlobPreview",
       "Block",
       "Bold",
       "Break",
@@ -17205,6 +17476,8 @@
       "TextBox",
       "TextBoxBindNum",
       "TextBoxBindSum",
+      "TextEditor",
+      "TextView",
       "TimePicker",
       "Toast",
       "Toolbar",
@@ -17240,6 +17513,8 @@
       "applicableTags": [
         "Alert",
         "Badge",
+        "BlobImage",
+        "BlobPreview",
         "Block",
         "Bold",
         "Break",
@@ -17362,6 +17637,8 @@
         "TextBox",
         "TextBoxBindNum",
         "TextBoxBindSum",
+        "TextEditor",
+        "TextView",
         "TimePicker",
         "Toolbar",
         "ToolbarAligner",
@@ -17382,6 +17659,8 @@
       "applicableTags": [
         "Alert",
         "Badge",
+        "BlobImage",
+        "BlobPreview",
         "Block",
         "Bold",
         "Break",
@@ -17504,6 +17783,8 @@
         "TextBox",
         "TextBoxBindNum",
         "TextBoxBindSum",
+        "TextEditor",
+        "TextView",
         "TimePicker",
         "Toolbar",
         "ToolbarAligner",
@@ -17524,6 +17805,8 @@
       "applicableTags": [
         "Alert",
         "Badge",
+        "BlobImage",
+        "BlobPreview",
         "Block",
         "Bold",
         "Break",
@@ -17646,6 +17929,8 @@
         "TextBox",
         "TextBoxBindNum",
         "TextBoxBindSum",
+        "TextEditor",
+        "TextView",
         "TimePicker",
         "Toolbar",
         "ToolbarAligner",
@@ -17666,6 +17951,8 @@
       "applicableTags": [
         "Alert",
         "Badge",
+        "BlobImage",
+        "BlobPreview",
         "Block",
         "Bold",
         "Break",
@@ -17788,6 +18075,8 @@
         "TextBox",
         "TextBoxBindNum",
         "TextBoxBindSum",
+        "TextEditor",
+        "TextView",
         "TimePicker",
         "Toolbar",
         "ToolbarAligner",
@@ -17808,6 +18097,8 @@
       "applicableTags": [
         "Alert",
         "Badge",
+        "BlobImage",
+        "BlobPreview",
         "Block",
         "Bold",
         "Break",
@@ -17930,6 +18221,8 @@
         "TextBox",
         "TextBoxBindNum",
         "TextBoxBindSum",
+        "TextEditor",
+        "TextView",
         "TimePicker",
         "Toolbar",
         "ToolbarAligner",
@@ -17950,6 +18243,8 @@
       "applicableTags": [
         "Alert",
         "Badge",
+        "BlobImage",
+        "BlobPreview",
         "Block",
         "Bold",
         "Break",
@@ -18072,6 +18367,8 @@
         "TextBox",
         "TextBoxBindNum",
         "TextBoxBindSum",
+        "TextEditor",
+        "TextView",
         "TimePicker",
         "Toolbar",
         "ToolbarAligner",
@@ -18092,6 +18389,8 @@
       "applicableTags": [
         "Alert",
         "Badge",
+        "BlobImage",
+        "BlobPreview",
         "Block",
         "Bold",
         "Break",
@@ -18214,6 +18513,8 @@
         "TextBox",
         "TextBoxBindNum",
         "TextBoxBindSum",
+        "TextEditor",
+        "TextView",
         "TimePicker",
         "Toolbar",
         "ToolbarAligner",
@@ -18234,6 +18535,8 @@
       "applicableTags": [
         "Alert",
         "Badge",
+        "BlobImage",
+        "BlobPreview",
         "Block",
         "Bold",
         "Break",
@@ -18356,6 +18659,8 @@
         "TextBox",
         "TextBoxBindNum",
         "TextBoxBindSum",
+        "TextEditor",
+        "TextView",
         "TimePicker",
         "Toolbar",
         "ToolbarAligner",
@@ -18377,6 +18682,8 @@
       "applicableTags": [
         "Alert",
         "Badge",
+        "BlobImage",
+        "BlobPreview",
         "Block",
         "Bold",
         "Break",
@@ -18499,6 +18806,8 @@
         "TextBox",
         "TextBoxBindNum",
         "TextBoxBindSum",
+        "TextEditor",
+        "TextView",
         "TimePicker",
         "Toolbar",
         "ToolbarAligner",
@@ -18519,6 +18828,8 @@
       "applicableTags": [
         "Alert",
         "Badge",
+        "BlobImage",
+        "BlobPreview",
         "Block",
         "Bold",
         "Break",
@@ -18641,6 +18952,8 @@
         "TextBox",
         "TextBoxBindNum",
         "TextBoxBindSum",
+        "TextEditor",
+        "TextView",
         "TimePicker",
         "Toolbar",
         "ToolbarAligner",
@@ -18661,6 +18974,8 @@
       "applicableTags": [
         "Alert",
         "Badge",
+        "BlobImage",
+        "BlobPreview",
         "Block",
         "Bold",
         "Break",
@@ -18783,6 +19098,8 @@
         "TextBox",
         "TextBoxBindNum",
         "TextBoxBindSum",
+        "TextEditor",
+        "TextView",
         "TimePicker",
         "Toolbar",
         "ToolbarAligner",
@@ -18803,6 +19120,8 @@
       "applicableTags": [
         "Alert",
         "Badge",
+        "BlobImage",
+        "BlobPreview",
         "Block",
         "Bold",
         "Break",
@@ -18925,6 +19244,8 @@
         "TextBox",
         "TextBoxBindNum",
         "TextBoxBindSum",
+        "TextEditor",
+        "TextView",
         "TimePicker",
         "Toolbar",
         "ToolbarAligner",
