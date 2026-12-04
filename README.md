@@ -29,7 +29,7 @@ A2v10.Xaml.Autocomplete/          VSIX-расширение (.NET FW 4.8)
   XamlCompletionCommitManager.cs  IAsyncCompletionCommitManager (контекстный коммит)
   Element.cs                      Модель completion-элемента
 
-A2v10.Xaml.SchemaGenerator/       Генератор JSON-схемы (.NET 8+)
+A2v10.Xaml.SchemaGenerator/       Генератор JSON-схемы (.NET 10)
   Program.cs                      CLI точка входа
   SchemaGenerator.cs              Рефлексия сборки A2v10.ViewEngine.Xaml
 ```
